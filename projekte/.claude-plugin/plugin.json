@@ -1,0 +1,6 @@
+{
+  "name": "projekte",
+  "version": "0.1.0",
+  "description": "Projektverwaltung — alle Git-Projekte auf einen Blick, abschliessen, merken",
+  "types": "./types/index.d.ts"
+}

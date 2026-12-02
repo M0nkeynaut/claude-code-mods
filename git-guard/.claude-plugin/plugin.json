@@ -1,0 +1,5 @@
+{
+  "name": "git-guard",
+  "version": "0.1.0",
+  "description": "Blockiert git push zu KOM_DK Git ohne bestätigten Bereich (badb/DCU)"
+}
