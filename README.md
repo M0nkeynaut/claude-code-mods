@@ -57,3 +57,7 @@ claude plugin install projekte --marketplace M0nkeynaut/claude-code-mods
 ## Lizenz
 
 MIT
+
+---
+
+*Vibe-codet mit [Claudet](https://claude.ai) (Anthropic).*
