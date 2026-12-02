@@ -1,6 +1,6 @@
 # Claude Code Mods
 
-> Vibe-codet mit Claude Code. Drei Mods, die Claude Code um nützliche Funktionen erweitern.
+> **Dieses Projekt ist vibe-codet.** Der gesamte Code wurde von der KI Claudet (Anthropic) geschrieben.
 
 ## Mods
 
@@ -48,6 +48,11 @@ claude plugin install projekte --marketplace M0nkeynaut/claude-code-mods
 
 - **Git-Guard:** Die IP/Hostname des Git-Servers in `hooks/register.ts` anpassen (`KOM_DK_PATTERNS`)
 - **Projekte:** Den Projektordner in `hooks/register.tsx` anpassen (`PROJECTS_DIR`)
+
+## Mitwirkende
+
+- [M0nkeynaut](https://github.com/M0nkeynaut): Idee, Anforderungen, Tests
+- [Claudet](https://claude.ai) (Anthropic): Code und Dokumentation
 
 ## Lizenz
 
